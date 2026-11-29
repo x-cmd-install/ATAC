@@ -38,7 +38,7 @@ Total: **23,229** lines of code across **235** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,758 · **Forks**: 147 · **Open issues**: 105 · **Contributors**: 28
+- **Stars**: 3,759 · **Forks**: 147 · **Open issues**: 105 · **Contributors**: 28
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **23,229** lines of code across **235** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 0 | 4 | 0 | 0 | 0 |
-| last60d | 2026-09-29 | 1 | 1 | 5 | 0 | 0 | 6 |
-| 90d | 2026-08-30 | 2 | 2 | 5 | 1 | 0 | 19 |
-| last180d | 2026-06-01 | 2 | 4 | 7 | 1 | 2 | 21 |
-| 360d | 2025-12-03 | 3 | 7 | 10 | 7 | 4 | 37 |
-| last720d | 2024-12-08 | 11 | 22 | 11 | 41 | 10 | 148 |
+| 30d | 2026-10-30 | 0 | 0 | 4 | 0 | 0 | 0 |
+| last60d | 2026-09-30 | 1 | 1 | 5 | 0 | 0 | 6 |
+| 90d | 2026-08-31 | 2 | 2 | 5 | 1 | 0 | 19 |
+| last180d | 2026-06-02 | 2 | 4 | 7 | 1 | 2 | 21 |
+| 360d | 2025-12-04 | 3 | 7 | 10 | 7 | 4 | 37 |
+| last720d | 2024-12-09 | 11 | 22 | 11 | 41 | 10 | 148 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for ATAC lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:07:33Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:34:37Z._
