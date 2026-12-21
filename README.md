@@ -48,12 +48,12 @@ Total: **23,229** lines of code across **235** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-10-21 | 0 | 0 | 4 | 0 | 0 | 0 |
-| 90d | 2026-09-21 | 1 | 2 | 5 | 1 | 0 | 6 |
-| last180d | 2026-06-23 | 2 | 4 | 7 | 1 | 0 | 21 |
-| 360d | 2025-12-25 | 3 | 7 | 10 | 6 | 4 | 32 |
-| last720d | 2024-12-30 | 11 | 21 | 11 | 39 | 9 | 144 |
+| 30d | 2026-11-21 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-22 | 0 | 0 | 4 | 0 | 0 | 0 |
+| 90d | 2026-09-22 | 1 | 2 | 5 | 1 | 0 | 6 |
+| last180d | 2026-06-24 | 2 | 4 | 7 | 1 | 0 | 21 |
+| 360d | 2025-12-26 | 3 | 7 | 10 | 6 | 4 | 32 |
+| last720d | 2024-12-31 | 11 | 21 | 11 | 39 | 9 | 144 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for ATAC lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:02:42Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:42:25Z._
